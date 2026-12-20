@@ -1,0 +1,64 @@
+/* DETAILS.CSS - Course detail pages */
+.course-hero{background:linear-gradient(135deg,#1e1b4b,#312e81 55%,#4c1d95);color:var(--white);padding:50px 0}
+.course-hero-inner{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:start}
+.course-hero .breadcrumb{color:#e0e7ff}.course-hero .breadcrumb a{color:#c7d2fe}
+.hero-category{display:inline-block;background:rgba(255,255,255,.15);color:#c7d2fe;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:4px 12px;border-radius:20px;margin-bottom:14px}
+.course-hero h1{font-size:38px;margin-bottom:12px}
+.course-hero-desc{color:#e0e7ff;font-size:17px;margin-bottom:18px;max-width:650px}
+.rating-line{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:15px;margin-bottom:16px}
+.rating-stars{color:#fbbf24;font-weight:700}
+.course-facts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.fact{background:rgba(255,255,255,.12);border-radius:20px;padding:6px 14px;font-size:14px;font-weight:600}
+.hero-instructor{font-size:15px;color:#e0e7ff}.hero-instructor strong{color:var(--white)}
+.enroll-card{background:var(--white);color:var(--dark);border-radius:16px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+.enroll-card img{width:100%;height:190px;object-fit:cover;background:linear-gradient(135deg,var(--blue),var(--purple))}
+.enroll-body{padding:22px}
+.enroll-price{font-size:32px;font-weight:800;margin-bottom:14px}.enroll-price.free{color:#16a34a}
+.enroll-card .btn{width:100%;text-align:center;padding:12px;font-size:16px}
+.btn-enrolled{background:#16a34a;color:var(--white)}.btn-enrolled:hover{background:#15803d}
+.cancel-link{display:none;width:100%;background:none;border:none;color:var(--gray);text-decoration:underline;font-size:14px;margin-top:10px;cursor:pointer}
+.cancel-link:hover{color:#dc2626}
+.enroll-list{list-style:none;margin-top:16px;font-size:14px;color:var(--gray)}
+.enroll-list li{padding:4px 0}
+.enroll-list li::before{content:"\2713";color:#16a34a;font-weight:700;margin-right:8px}
+.detail-title{font-size:28px;margin-bottom:22px}
+.learn-box{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:26px}
+.learn-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 30px}
+.learn-list li::before{content:"\2713";color:#16a34a;font-weight:700;margin-right:10px}
+.req-title{font-size:20px;margin:28px 0 10px}
+.req-list{padding-left:22px;color:var(--gray)}.req-list li{margin-bottom:4px}
+.syllabus-summary{color:var(--gray);margin:-10px 0 18px}
+.module{background:var(--white);border:1px solid var(--border);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.module summary{display:flex;align-items:center;gap:14px;padding:16px 20px;font-weight:600;cursor:pointer;list-style:none}
+.module summary::-webkit-details-marker{display:none}
+.module summary::before{content:"+";font-size:22px;color:var(--blue);width:18px}
+.module[open] summary::before{content:"\2212"}
+.module[open] summary{background:var(--light-bg);color:var(--blue)}
+.module-title{flex:1}
+.module-info{font-size:13px;font-weight:500;color:var(--gray)}
+.lesson-list{list-style:none;padding:6px 20px 16px 52px}
+.lesson-list li{padding:8px 0;border-bottom:1px dashed var(--border);font-size:15px;color:var(--gray)}
+.lesson-list li:last-child{border-bottom:none}
+.lesson-list li::before{content:"\25B6";font-size:10px;color:var(--blue);margin-right:10px}
+.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.benefit-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:24px 20px;text-align:center;transition:all .3s}
+.benefit-card:hover{border-color:var(--blue);box-shadow:var(--shadow);transform:translateY(-4px)}
+.benefit-icon{display:block;font-size:34px;margin-bottom:10px}
+.benefit-card h3{font-size:17px;margin-bottom:6px}.benefit-card p{font-size:14px;color:var(--gray)}
+.instructor-box{display:flex;gap:24px;align-items:flex-start;background:var(--white);border:1px solid var(--border);border-radius:14px;padding:28px}
+.instructor-avatar{flex-shrink:0;width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));color:var(--white);font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.instructor-box h3{font-size:22px}
+.instructor-role{color:var(--purple);font-weight:600;margin-bottom:10px}
+.instructor-stats{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-size:14px;font-weight:600}
+.review-summary{display:flex;align-items:center;gap:18px;margin-bottom:24px}
+.rating-big{font-size:54px;font-weight:800;line-height:1}
+.review-summary .rating-stars{font-size:20px;display:block}
+.review-summary p{color:var(--gray);font-size:14px}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.review-card .stars{color:#f59e0b;font-size:18px;margin-bottom:8px}
+.review-card p{color:var(--gray);font-size:15px;margin-bottom:14px}
+.review-card h4{font-size:15px}.review-card span{font-size:13px;color:var(--gray)}
+/* Quiz button inside the enroll card */
+.enroll-card .quiz-btn{display:none;margin-top:10px}
+.enroll-card .quiz-note{font-size:13px;color:var(--gray);margin-top:10px;text-align:center}

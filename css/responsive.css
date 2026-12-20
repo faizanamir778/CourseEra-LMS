@@ -1,0 +1,40 @@
+/* RESPONSIVE.CSS - Tablet and mobile (always linked LAST) */
+@media (max-width:992px){
+ .hero-inner{grid-template-columns:1fr}
+ .hero-text h1{font-size:38px}
+ .hero-image img{height:300px}
+ .category-grid{grid-template-columns:repeat(3,1fr)}
+ .testimonial-grid{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:1fr 1fr 1fr}
+ .skills-grid{grid-template-columns:repeat(2,1fr)}
+ .career-grid,.values-grid,.review-grid,.contact-layout,.about-intro{grid-template-columns:1fr}
+ .team-grid{grid-template-columns:repeat(2,1fr)}
+ .course-hero-inner{grid-template-columns:1fr}
+ .enroll-card{max-width:420px}
+ .benefit-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+ .menu-toggle{display:block}
+ .nav-menu{display:none;position:absolute;top:70px;left:0;width:100%;flex-direction:column;align-items:flex-start;gap:14px;background:var(--white);padding:20px;border-bottom:1px solid var(--border);max-height:80vh;overflow-y:auto}
+ .nav-menu.open{display:flex}
+ .dropdown-menu{display:block;position:static;width:100%;box-shadow:none;border:none;padding-left:12px}
+ .section{padding:50px 0}
+ .section-header-row{flex-direction:column;align-items:flex-start;gap:14px}
+ .hero{padding:40px 0}.hero-text h1{font-size:32px}
+ .stats-grid{grid-template-columns:repeat(2,1fr);gap:24px}
+ .category-grid,.partner-grid,.footer-grid{grid-template-columns:repeat(2,1fr)}
+ .testimonial-grid{grid-template-columns:1fr}
+ .filter-bar{flex-direction:column;align-items:stretch}
+ .page-header{padding:36px 0}.page-header h1{font-size:30px}
+ .course-hero h1{font-size:30px}
+ .learn-list{grid-template-columns:1fr}
+ .instructor-box{flex-direction:column}
+ .module summary{flex-wrap:wrap}
+}
+@media (max-width:480px){
+ .course-grid{grid-template-columns:1fr}
+ .hero-text h1{font-size:28px}
+ .search-form{flex-direction:column;gap:8px}
+ .footer-grid,.skills-grid,.team-grid,.benefit-grid{grid-template-columns:1fr}
+ .form-card,.auth-card .form-card{padding:22px}
+}

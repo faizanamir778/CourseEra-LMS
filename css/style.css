@@ -1,0 +1,62 @@
+/* STYLE.CSS - Shared styles used on EVERY page */
+:root{--blue:#2563eb;--blue-dark:#1d4ed8;--purple:#7c3aed;--dark:#1f2937;--gray:#6b7280;--light-bg:#f5f7ff;--border:#e5e7eb;--white:#fff;--shadow:0 4px 14px rgba(0,0,0,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;color:var(--dark);background:var(--white);line-height:1.6}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+h1,h2,h3,h4{line-height:1.25}
+.container{width:100%;max-width:1150px;margin:0 auto;padding:0 20px}
+/* Buttons */
+.btn{display:inline-block;padding:10px 22px;border-radius:8px;font-size:15px;font-weight:600;border:2px solid transparent;cursor:pointer;transition:all .3s ease;font-family:inherit}
+.btn-primary{background:var(--blue);color:var(--white)}
+.btn-primary:hover{background:var(--blue-dark);transform:translateY(-2px)}
+.btn-outline{border-color:var(--blue);color:var(--blue);background:transparent}
+.btn-outline:hover{background:var(--blue);color:var(--white)}
+.btn-white{background:var(--white);color:var(--blue)}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.btn-small{padding:7px 16px;font-size:14px}
+/* Navbar */
+.navbar{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.navbar-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-size:26px;font-weight:800;color:var(--blue)}
+.logo span{color:var(--purple)}
+.nav-menu{display:flex;align-items:center;gap:22px}
+.nav-link{font-weight:500;color:var(--dark);padding:6px 0;border-bottom:2px solid transparent;transition:color .3s,border-color .3s}
+.nav-link:hover,.nav-link.active{color:var(--blue);border-bottom-color:var(--blue)}
+.menu-toggle{display:none;background:none;border:none;font-size:28px;color:var(--dark);cursor:pointer}
+.dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:100%;left:0;width:250px;background:var(--white);border-radius:10px;box-shadow:var(--shadow);border:1px solid var(--border);padding:8px 0}
+.dropdown:hover .dropdown-menu{display:block}
+.dropdown-menu a{display:block;padding:9px 20px;font-size:15px}
+.dropdown-menu a:hover{background:var(--light-bg);color:var(--blue)}
+/* Sections */
+.section{padding:70px 0}
+.section-light{background:var(--light-bg)}
+.section-header{text-align:center;margin-bottom:40px}
+.section-header h2{font-size:32px;margin-bottom:8px}
+.section-header p{color:var(--gray)}
+.section-header-row{display:flex;justify-content:space-between;align-items:center;text-align:left}
+/* Footer */
+.footer{background:#111827;color:#d1d5db;padding-top:60px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:30px}
+.logo-light{color:var(--white);display:inline-block;margin-bottom:12px}
+.footer-about p{font-size:14px;color:#9ca3af}
+.footer-col h4{color:var(--white);margin-bottom:14px}
+.footer-col a{display:block;font-size:14px;color:#9ca3af;margin-bottom:8px;transition:color .3s}
+.footer-col a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid #374151;margin-top:40px;padding:18px 0;text-align:center;font-size:14px;color:#9ca3af}
+/* Scroll to top */
+.scroll-top{position:fixed;bottom:24px;right:24px;width:46px;height:46px;border:none;border-radius:50%;background:var(--blue);color:var(--white);font-size:22px;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s;z-index:200}
+.scroll-top.show{opacity:1;visibility:visible}
+.scroll-top:hover{background:var(--purple);transform:translateY(-3px)}
+/* Page header */
+.page-header{background:linear-gradient(135deg,#eef2ff,#f5f3ff);padding:50px 0;border-bottom:1px solid var(--border)}
+.page-header h1{font-size:38px;margin-bottom:10px}
+.page-header p{color:var(--gray);max-width:650px}
+.breadcrumb{font-size:14px;margin-bottom:10px}
+.breadcrumb a{color:var(--blue);font-weight:600}
+.breadcrumb a:hover{text-decoration:underline}
+/* Toast */
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:#111827;color:var(--white);padding:14px 24px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:90%;text-align:center;opacity:0;visibility:hidden;transition:all .4s;z-index:300}
+.toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}

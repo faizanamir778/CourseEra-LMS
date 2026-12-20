@@ -1,0 +1,46 @@
+/* CourseEra visual refresh: loaded after existing page styles. */
+:root{--blue:#0056d2;--blue-dark:#0044aa;--purple:#087e83;--dark:#0f172a;--gray:#52637a;--light-bg:#f1f5f9;--border:#dce5ef;--shadow:0 8px 24px rgba(15,23,42,.08)}
+body{font-family:system-ui,"Segoe UI",Arial,sans-serif;background:#fff}
+.navbar{box-shadow:0 3px 16px rgba(15,23,42,.05)}
+.logo{letter-spacing:-1px}.nav-link{font-size:14px;font-weight:600}
+.btn{border-radius:10px;min-height:44px;line-height:1.4;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .18s,color .18s,box-shadow .18s,transform .18s;border-width:1px;text-align:center}
+.btn-primary{background:var(--blue);box-shadow:0 4px 10px rgba(0,86,210,.18)}
+.btn-primary:hover{background:var(--blue-dark);box-shadow:0 7px 16px rgba(0,86,210,.25)}
+.btn-outline{background:#fff;border-color:var(--blue);color:var(--blue)}
+.btn:active{transform:translateY(1px)}.btn:disabled{opacity:.65;cursor:wait;transform:none}
+.btn-small{min-height:38px}.btn-block{width:100%}
+:where(a,button,input,select,textarea,summary):focus-visible{outline:3px solid #087e83;outline-offset:3px}
+.hero,.page-header{background:linear-gradient(120deg,#eaf3ff,#f0faf9)}
+.hero-text h1,.page-header h1{letter-spacing:-1.3px;color:#0f172a}
+.hero-image img{box-shadow:0 20px 45px rgba(15,23,42,.16)}
+.stats,.cta{background:linear-gradient(115deg,#003e9b,#087e83)}
+.course-hero{background:linear-gradient(125deg,#0f172a,#123d75 65%,#08656c)}
+.course-card,.category-card,.learn-card,.benefit-card,.testimonial-card,.quiz-question,.enroll-card{border-radius:16px;box-shadow:var(--shadow)}
+.course-card:hover,.category-card:hover{box-shadow:0 14px 32px rgba(15,23,42,.13)}
+.course-card h3,.section-header h2{letter-spacing:-.4px}
+.course-image img{transition:transform .25s}.course-card:hover .course-image img{transform:scale(1.025)}
+.search-form:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px #0056d21a}
+.enroll-card .quiz-btn{display:flex;background:#0f172a;color:#fff;border-color:#0f172a;margin-top:12px}
+.enroll-card .quiz-btn:hover{background:#24466e;transform:translateY(-2px)}
+.enroll-card .certificate-link{display:flex;margin-top:10px}
+.quiz-option:has(input:checked){background:#eaf3ff;border-color:var(--blue)}
+.quiz-option:focus-within{outline:2px solid var(--blue);outline-offset:2px}
+.quiz-progress{border-radius:14px}.quiz-question{padding:24px}.quiz-result{border-radius:18px}
+.footer{background:#0f172a}.footer .logo span{color:#5eead4}
+@media(max-width:600px){.hero-text h1{font-size:34px}.page-header h1{font-size:30px}.quiz-question{padding:16px}.quiz-progress-top{gap:12px;flex-wrap:wrap}.btn{white-space:normal}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Lesson video library: accessible, click-to-load and responsive. */
+.lesson-list .video-lesson{padding:4px 0;list-style:none}
+.lesson-list .video-lesson::before{content:none}
+.lesson-watch{display:flex;align-items:center;gap:12px;width:100%;padding:12px;background:transparent;border:1px solid transparent;border-radius:10px;text-align:left;color:var(--dark);font:inherit;cursor:pointer}
+.lesson-watch:hover,.lesson-watch[aria-expanded=true]{background:#eaf3ff;border-color:#c5dbf5}
+.lesson-play-icon{display:grid;place-items:center;flex:0 0 34px;height:34px;background:#0056d2;color:white;border-radius:50%;font-size:13px}
+.lesson-name{flex:1;font-weight:600}
+.lesson-mode{font-size:12px;color:var(--gray);white-space:nowrap}
+.lesson-player{margin:8px 0 16px;padding:14px;border:1px solid var(--border);border-radius:12px;background:#fff}
+.lesson-player[hidden]{display:none}
+.lesson-media{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#0f172a}
+.lesson-note{font-size:13px;color:var(--gray);margin-top:10px}
+.lesson-source{display:inline-block;color:var(--blue);font-size:13px;font-weight:600;margin:10px 16px 0 0;text-decoration:underline}
+@media(max-width:600px){.lesson-list{padding-left:12px;padding-right:12px}.lesson-watch{flex-wrap:wrap}.lesson-mode{margin-left:46px}.lesson-player{padding:8px}}
