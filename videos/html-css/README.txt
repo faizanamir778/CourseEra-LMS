@@ -1,0 +1,1 @@
+Original English narrated mini-lessons created for this project. No third-party video downloads. MP4 (H.264/AAC). Synthetic speech. Each lesson includes a concept, example and practice exercise. These are short supplements, not full-length lectures.
