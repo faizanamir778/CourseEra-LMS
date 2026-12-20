@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all CourseEra courses.">
+    <title>All Courses | CourseEra</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/courses.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/refresh.css?v=2">
+    <link rel="stylesheet" href="css/premium.css?v=4">
+    <link rel="stylesheet" href="css/lms.css?v=5">
+    <script src="js/theme.js?v=5"></script>
+    <link rel="stylesheet" href="css/visual-pro.css?v=1">
+</head>
+<body class="catalog-page">
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">Course<span>Era</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link active">Courses</a>
+                <div class="dropdown">
+                    <a href="courses.html" class="nav-link">Explore &#9662;</a>
+                    <div class="dropdown-menu">
+                        <a href="web-development.html">Web Development</a>
+                        <a href="programming.html">Programming</a>
+                        <a href="data-science.html">Data Science</a>
+                        <a href="artificial-intelligence.html">Artificial Intelligence</a>
+                        <a href="machine-learning.html">Machine Learning</a>
+                        <a href="cybersecurity.html">Cybersecurity</a>
+                        <a href="graphic-design.html">Graphic Design</a>
+                        <a href="digital-marketing.html">Digital Marketing</a>
+                        <a href="business-management.html">Business Management</a>
+                        <a href="database-management.html">Database Management</a>
+                        <a href="mobile-development.html">Mobile App Development</a>
+                    </div>
+                </div>
+                <a href="my-learning.html" class="nav-link">My Learning</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+    <section class="page-header catalog-hero">
+        <div class="container catalog-hero-inner">
+            <div>
+                <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> All Courses</p>
+                <h1>All Courses</h1>
+                <p>Explore 33 courses across 11 subjects, from your first steps to advanced skills. Choose a topic, level and learning budget.</p>
+            </div>
+            <div class="catalog-summary"><strong>33</strong><span>Courses</span><i></i><strong>11</strong><span>Subjects</span></div>
+        </div>
+    </section>
+    <section class="section catalog-section" id="catalog">
+        <div class="container">
+            <div class="catalog-panel">
+                <div class="catalog-filter-heading"><h2>Find your next skill</h2><button type="button" class="text-arrow" data-open-guide>Need help choosing? →</button></div>
+            <div class="filter-bar">
+                <div class="filter-group filter-search"><label for="searchInput">Search</label><input type="text" id="searchInput" placeholder="Search by course, topic, or instructor..."></div>
+                <div class="filter-group"><label for="categoryFilter">Category</label><select id="categoryFilter"><option value="all">All Categories</option><option value="web-development">Web Development</option><option value="programming">Programming</option><option value="data-science">Data Science</option><option value="artificial-intelligence">Artificial Intelligence</option><option value="machine-learning">Machine Learning</option><option value="cybersecurity">Cybersecurity</option><option value="graphic-design">Graphic Design</option><option value="digital-marketing">Digital Marketing</option><option value="business-management">Business Management</option><option value="database-management">Database Management</option><option value="mobile-development">Mobile App Development</option></select></div>
+                <div class="filter-group">
+                    <label for="levelFilter">Level</label>
+                    <select id="levelFilter"><option value="all">All Levels</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option></select>
+                </div>
+                <div class="filter-group">
+                    <label for="priceFilter">Price</label>
+                    <select id="priceFilter"><option value="all">Free &amp; Paid</option><option value="free">Free only</option><option value="paid">Paid only</option></select>
+                </div>
+                <button type="button" id="clearFilters" class="btn btn-outline btn-small">Clear Filters</button>
+            </div>
+                <div class="quick-filter"><span>Quick filters</span><button type="button" data-quick="all">All courses</button><button type="button" data-quick="free">Free courses</button><button type="button" data-quick="paid">50% off paid</button><button type="button" data-quick="Beginner">Beginner friendly</button></div>
+            </div>
+            <div class="catalog-results"><p class="results-count" id="resultsCount" aria-live="polite"></p></div>
+            <div class="course-grid" id="courseGrid"></div>
+            <div class="no-results" id="noResults"><h3>No courses found</h3><p>Try a different word or clear the filters.</p></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo logo-light">Course<span>Era</span></a>
+                <p>CourseEra helps learners around the world gain job-ready skills through flexible online courses.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="courses.html">All Courses</a>
+                <a href="notes.html">Study Notes</a>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="web-development.html">Web Development</a>
+                <a href="programming.html">Programming</a>
+                <a href="data-science.html">Data Science</a>
+                <a href="artificial-intelligence.html">Artificial Intelligence</a>
+                <a href="machine-learning.html">Machine Learning</a>
+            </div>
+            <div class="footer-col">
+                <h4>More Topics</h4>
+                <a href="cybersecurity.html">Cybersecurity</a>
+                <a href="graphic-design.html">Graphic Design</a>
+                <a href="digital-marketing.html">Digital Marketing</a>
+                <a href="business-management.html">Business Management</a>
+                <a href="database-management.html">Database Management</a>
+                <a href="mobile-development.html">Mobile App Development</a>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CourseEra. All rights reserved. A university project.</p>
+        </div>
+    </footer>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">&#8593;</button>
+    <script src="js/main.js?v=5"></script>
+    <script src="js/course-guide-data.js?v=4"></script>
+    <script src="js/course-guide.js?v=4"></script>
+    <script src="js/search.js?v=4"></script>
+</body>
+</html>

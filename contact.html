@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the CourseEra team.">
+    <title>Contact Us | CourseEra</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/refresh.css?v=2">
+    <link rel="stylesheet" href="css/premium.css?v=4">
+    <link rel="stylesheet" href="css/lms.css?v=5">
+    <script src="js/theme.js?v=5"></script>
+    <link rel="stylesheet" href="css/visual-pro.css?v=1">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">Course<span>Era</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <div class="dropdown">
+                    <a href="courses.html" class="nav-link">Explore &#9662;</a>
+                    <div class="dropdown-menu">
+                        <a href="web-development.html">Web Development</a>
+                        <a href="programming.html">Programming</a>
+                        <a href="data-science.html">Data Science</a>
+                        <a href="artificial-intelligence.html">Artificial Intelligence</a>
+                        <a href="machine-learning.html">Machine Learning</a>
+                        <a href="cybersecurity.html">Cybersecurity</a>
+                        <a href="graphic-design.html">Graphic Design</a>
+                        <a href="digital-marketing.html">Digital Marketing</a>
+                        <a href="business-management.html">Business Management</a>
+                        <a href="database-management.html">Database Management</a>
+                        <a href="mobile-development.html">Mobile App Development</a>
+                    </div>
+                </div>
+                <a href="my-learning.html" class="nav-link">My Learning</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+    <section class="page-header">
+        <div class="container">
+            <p class="breadcrumb"><a href="index.html">Home</a> &#8250; Contact Us</p>
+            <h1>Contact Us</h1>
+            <p>Have a question about a course or your account? Send us a message and we will reply as soon as we can.</p>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container contact-layout">
+            <div class="contact-info">
+                <div class="info-card"><span class="info-icon">&#9993;</span><h3>Email</h3><p>support@courseera.example</p></div>
+                <div class="info-card"><span class="info-icon">&#9742;</span><h3>Phone</h3><p>+1 (555) 010-2030</p></div>
+                <div class="info-card"><span class="info-icon">&#128205;</span><h3>Address</h3><p>CourseEra Learning Hub, 123 Education Street</p></div>
+                <div class="info-card"><span class="info-icon">&#128339;</span><h3>Support Hours</h3><p>Monday to Friday, 9:00 AM to 6:00 PM</p></div>
+            </div>
+            <div class="form-card">
+                <h2>Send Us a Message</h2>
+                <p>Fill in the form and our team will get back to you.</p>
+                <div class="form-success" id="formSuccess">Thank you! Your message has been sent successfully.</div>
+                <form id="contactForm" novalidate>
+                    <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" placeholder="Your full name"><span class="form-error" id="nameError"></span></div>
+                    <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" placeholder="you@example.com"><span class="form-error" id="emailError"></span></div>
+                    <div class="form-group"><label for="subject">Subject</label><select id="subject"><option value="">Choose a subject</option><option value="course">Question about a course</option><option value="account">Account help</option><option value="feedback">Feedback</option><option value="other">Other</option></select><span class="form-error" id="subjectError"></span></div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message" placeholder="Write your message here..."></textarea><span class="form-error" id="messageError"></span></div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo logo-light">Course<span>Era</span></a>
+                <p>CourseEra helps learners around the world gain job-ready skills through flexible online courses.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="courses.html">All Courses</a>
+                <a href="notes.html">Study Notes</a>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="web-development.html">Web Development</a>
+                <a href="programming.html">Programming</a>
+                <a href="data-science.html">Data Science</a>
+                <a href="artificial-intelligence.html">Artificial Intelligence</a>
+                <a href="machine-learning.html">Machine Learning</a>
+            </div>
+            <div class="footer-col">
+                <h4>More Topics</h4>
+                <a href="cybersecurity.html">Cybersecurity</a>
+                <a href="graphic-design.html">Graphic Design</a>
+                <a href="digital-marketing.html">Digital Marketing</a>
+                <a href="business-management.html">Business Management</a>
+                <a href="database-management.html">Database Management</a>
+                <a href="mobile-development.html">Mobile App Development</a>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CourseEra. All rights reserved. A university project.</p>
+        </div>
+    </footer>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">&#8593;</button>
+    <script src="js/main.js?v=5"></script>
+    <script src="js/course-guide-data.js?v=4"></script>
+    <script src="js/course-guide.js?v=4"></script>
+    <script src="js/forms.js?v=5"></script>
+</body>
+</html>
